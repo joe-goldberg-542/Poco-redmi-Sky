@@ -140,7 +140,7 @@ jobs:
       - name: Package Boot Image
         if: github.event.inputs.TODO != 'defconfig' && github.event.inputs.TEST == 'no'
         env:
-          BOOT_IMG_URL: "https://www.dropbox.com/scl/fi/ol0a3ws5opeigktk557nr/Aospaboot.img?rlkey=2pr6d2itoicnbe77qzi7a4d9w&st=n5tco2fn&dl=1"
+          BOOT_IMG_URL: "https://www.dropbox.com/scl/fi/zgie9z9goz3s5rgnmrzw1/pixelboot.img?rlkey=im9attz4iku3ogkt08l4bovjh&st=0abkpbzt&dl=1"
         shell: bash
         run: |
           echo "::group::[*] Packaging Boot Image"
