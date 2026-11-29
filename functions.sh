@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 resolve_kernel_source() {
-  echo "https://github.com/suvojeet-sengupta/android_kernel_xiaomi_sm4450|lineage-24.0|android15-6.6"
+  echo "https://github.com/TopexGuy/android_kernel_xiaomi_sm4450|17|android15-6.6"
 }
 
 resolve_susfs_branch() {
